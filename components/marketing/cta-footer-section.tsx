@@ -83,7 +83,7 @@ export function CTAFooterSection() {
             <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
               <li>
                 <a
-                  href="mailto:hello@example.com"
+                  href="mailto:thomas_ho@126.com"
                   className="inline-flex items-center gap-2 transition hover:text-foreground"
                 >
                   <Mail className="h-4 w-4" />

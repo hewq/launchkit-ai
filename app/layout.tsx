@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     title: "LaunchKit AI - AI 产品官网模板",
     description:
       "一个专为 AI 工具、SaaS 产品和独立开发者设计的 Next.js 官网模板。",
-    url: "https://launchkit-ai.example.com",
+    url: "https://launchkit-ai-ruby.vercel.app/",
     siteName: "LaunchKit AI",
     locale: "zh_CN",
     type: "website",
